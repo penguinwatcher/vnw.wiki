@@ -48,6 +48,7 @@ already
 
 yet
 * create, delete, update, get-topology
+* list-extensions
 * create, delete, update, get-channel
 * list-channels
 * create, delete, update, get-node
