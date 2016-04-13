@@ -38,6 +38,8 @@ low level command line interface
 already
 
 yet
+* create, delete, update, get-topology
+* list-extensions
 
 web api
 --------
@@ -45,6 +47,11 @@ web api
 already
 
 yet
+* create, delete, update, get-topology
+* create, delete, update, get-channel
+* list-channels
+* create, delete, update, get-node
+* list-nodes
 
 command line interface
 -------- 
@@ -59,5 +66,4 @@ already
 yet
 * web api operation
 * topology viewer
-
 
