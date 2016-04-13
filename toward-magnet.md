@@ -23,7 +23,6 @@ already
 * forever
 
 yet
-
 * tornado
 * tomcat
 * mysql
@@ -32,5 +31,31 @@ yet
 * nginx
 * docker
 * runC
+
+low level command line interface
+--------
+
+already
+yet
+
+web api
+--------
+
+already
+yet
+
+command line interface
+-------- 
+
+equivalent to web api.
+
+web gui
+--------
+
+already
+
+yet
+* web api operation
+* topology viewer
 
 
