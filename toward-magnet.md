@@ -44,7 +44,7 @@ yet
 web api
 --------
 
-has better to implemented with websocket+jsonrpc
+should be implemented with websocket+jsonrpc
 
 already
 
