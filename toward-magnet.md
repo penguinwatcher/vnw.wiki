@@ -53,6 +53,7 @@ yet
 * list-channels
 * create, delete, update, get-node
 * list-nodes
+* magnet-coil
 
 command line interface
 -------- 
