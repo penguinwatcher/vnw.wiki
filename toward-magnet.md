@@ -15,6 +15,7 @@ yet
 * dnsmasq
 * open vswitch
 
+
 extension app
 --------
 
@@ -22,7 +23,14 @@ already
 * forever
 
 yet
+
+* tornado
+* tomcat
+* mysql
+* postgresql
+* haproxy
+* nginx
 * docker
 * runC
-* tornado
+
 
