@@ -39,16 +39,18 @@ already
 
 yet
 * create, delete, update, get-topology
-* list-extensions
+* list-available-apps
 
 web api
 --------
+
+has better to implemented with websocket+jsonrpc
 
 already
 
 yet
 * create, delete, update, get-topology
-* list-extensions
+* list-available-apps
 * create, delete, update, get-channel
 * list-channels
 * create, delete, update, get-node
